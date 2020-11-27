@@ -99,4 +99,6 @@ Micro Frontends背后的想法是将网站或Web应用程序视为由独立团�
 - 安全检测  
  
 
+[美团微前端实践](https://tech.meituan.com/2020/02/27/meituan-waimai-micro-frontends-practice.html)
+[微前端知识](https://juejin.cn/post/6844904162509979662)
   
